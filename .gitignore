@@ -1,0 +1,13 @@
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.glb
+*.gltf
+*.json
+*.jsonl
+*.zip
+.env*
+.venv/
+__pycache__/
+node_modules/
